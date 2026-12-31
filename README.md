@@ -185,6 +185,7 @@ Peppol, EN 16931, and the EU e-invoicing directive (2014/55/EU) for cross-border
 - [einvoicing (PHP)](https://github.com/josemmo/einvoicing) - PHP library for reading and creating European-compliant electronic invoices (EN 16931).
 - [eInvoicing-EN16931](https://github.com/ConnectingEurope/eInvoicing-EN16931) - Official validation artefacts for the European eInvoicing standard EN 16931.
 - [en16931-cii2ubl](https://github.com/phax/en16931-cii2ubl) - Converter for EN 16931 electronic invoices from CII to UBL format.
+- [eu-einvoice-reader](https://github.com/docfaro-com/eu-einvoice-reader) - Local JavaScript and TypeScript library and CLI for reading European e-invoices and pre-checking EN 16931, XRechnung, Factur-X, and KSeF FA(3) files.
 - [Factur-X](https://github.com/akretion/factur-x) - Python library for Factur-X, the e-invoicing standard for France and Germany based on EN 16931.
 - [Mustang](https://github.com/ZUGFeRD/mustangproject) - Java e-invoicing library, validator, and tool for Factur-X, ZUGFeRD, and XRechnung.
 - [OpenXRechnungToolbox](https://github.com/jcthiele/OpenXRechnungToolbox) - GUI for visualization and validation of XRechnung and other EN 16931-compliant e-invoices.
